@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Insurance Management System</title><link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">Insure<span>Flow</span></a><div id="nav-user"></div></header>
+  <main class="container">
+    <section id="auth-view" class="auth-layout">
+      <div class="hero"><p class="eyebrow">ACADEMIC PROJECT PROTOTYPE</p><h1>Insurance, made easier to understand.</h1><p>Compare sample plans, estimate premiums and follow a simulated claim workflow.</p><div class="notice">Demo only: no real insurance cover is provided and no real payments are processed.</div></div>
+      <div class="panel auth-panel">
+        <div class="tabs"><button class="tab active" data-tab="login">Login</button><button class="tab" data-tab="register">Register</button></div>
+        <form id="login-form"><h2>Welcome back</h2><label>Email<input name="email" type="email" required placeholder="you@example.com"></label><label>Password<input name="password" type="password" required></label><button class="primary full">Login</button><p class="muted small">Demo accounts are listed in README.md.</p></form>
+        <form id="register-form" class="hidden"><h2>Create policyholder account</h2><label>Full name<input name="full_name" required></label><label>Email<input name="email" type="email" required></label><label>Phone<input name="phone"></label><label>Password<input name="password" type="password" minlength="8" required></label><button class="primary full">Create account</button></form>
+        <p id="auth-message" class="message"></p>
+      </div>
+    </section>
+    <section id="app-view" class="hidden">
+      <div class="welcome"><div><p class="eyebrow" id="role-label"></p><h1 id="welcome-title">Dashboard</h1><p class="muted">Manage your sample insurance activities.</p></div><button id="logout" class="secondary">Logout</button></div>
+      <nav class="navtabs" id="dashboard-tabs"></nav>
+      <div id="dashboard-content"></div>
+    </section>
+    <p id="global-message" class="message"></p>
+  </main>
+  <footer>InsureFlow · Educational prototype · Fictional sample data only</footer>
+  <script src="/js/app.js"></script>
+</body></html>
