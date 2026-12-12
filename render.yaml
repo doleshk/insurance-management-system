@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: insurance-management-system
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DB_CLIENT
+        value: sqlite
+      - key: JWT_SECRET
+        generateValue: true
